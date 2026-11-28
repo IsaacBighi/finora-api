@@ -3,7 +3,7 @@ import { IPasswordHasher } from '@modules/user/application/ports/password-hasher
 import { User } from '@modules/user/domain/entities/user';
 import { IUserRepository } from '@modules/user/domain/repository/user-repository';
 import { Email } from '@modules/user/domain/value-objects/email';
-import { EmailAlreadyInUseError } from '../../domain/errors/email-already-in-use.error';
+import { EmailAlreadyInUseError } from '@/modules/user/domain/errors/email-already-in-use.error';
 import { CreateUserInputDto } from './dto/create-user.input.dto';
 import { CreateUserOutputDto } from './dto/create-user.output.dto';
 
