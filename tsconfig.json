@@ -6,7 +6,8 @@
 
     "paths": {
       "@/*": ["./src/*"],
-      "@modules/*": ["./src/modules/*"]
+      "@modules/*": ["./src/modules/*"],
+      "@tests/modules/*": ["./tests/modules/*"]
     },
     "strict": true,
     "esModuleInterop": true,
