@@ -32,6 +32,8 @@ export class CreateUserUseCase {
       hashedPassword,
     });
 
+    await this.userRepository.save(user);
+
     return {
       id: user.id,
       name: user.name,
