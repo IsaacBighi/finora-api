@@ -17,6 +17,7 @@ export default defineConfig({
         'src/**/*.d.ts',
         'src/**/**/domain/repository/**',
         'src/**/**/application/ports/**',
+        'src/**/**/use-cases/**/dto/**',
       ],
     },
   },
